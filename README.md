@@ -1,14 +1,11 @@
 ### Hi there 👋 I'm Brittany! 
 
-I am an IT professional with a passion for cloud-based services, systems administration and cybersecurity. Feel free to check out my current labs and projects! 
+<h2>Cloud Solutions Engineer | Healthcare IT, Zero Trust & Infrastructure Automation</h2>
 
+ Engineering secure, highly available multi-cloud and hybrid environments. I specialize in building Zero Trust architectures (NIST/CIS), automating hybrid infrastructure with Terraform and Python, and provisioning compliant platforms for complex clinical integrations. Driven to build and implement solutions that replace manual operations with resilient CI/CD pipelines, protecting sensitive data while laying the foundation for scalable, next-generation workloads.
 
-<h2>🔍🌥️ Cloud Security and CyberSecurity Projects:</h2>
+<h2>🔍🌥️ Cloud and CyberSecurity Projects:</h2>
 
-- <b>Securing Access to Azure VNet</b>
-  - [Securing Access to Azure VNet](https://github.com/brireyn/Azure-VNet)
-- <b>Monitoring Resources with AWS CloudWatch Lab</b>
-  - <b>[Monitoring Resources with Custom AWS CloudWatch Dashboards](https://github.com/brireyn/Monitor-Resources--AWS) </b>
 - <b>SIEM Analysis Lab</b>
   - <b>[Azure HoneyPot SIEM Analysis](https://github.com/brireyn/SIEM-Analysis-Lab) </b>
 
@@ -30,8 +27,9 @@ I am an IT professional with a passion for cloud-based services, systems adminis
 
 <h3>🐱‍💻 What I’m currently studying:</h3>
 
-  • Cisco CCNA - Certification Exam 
+  • Cisco CCNA - Certification  
   • Udemy - AI in Healthcare: AI-Driven EHR & Data Management
+  • PMP - Project Management Professional Certification
 
   
   
