@@ -30,11 +30,11 @@ I am an IT professional with a passion for cloud-based services, systems adminis
 
 <h3>🐱‍💻 What I’m currently studying:</h3>
 
-  • Cloud Deployment and Operations - AWS SysOps Administrator Associate Certification Exam 
+  • Cisco CCNA - Certification Exam 
+  • Udemy - AI in Healthcare: AI-Driven EHR & Data Management
+
   
-  • Azure Administrator AZ-104 Certification Exam
   
-  • Active Directory Enumeration and Attacks for Defense
   
  
   
