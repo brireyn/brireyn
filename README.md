@@ -7,7 +7,7 @@ Engineering secure, highly available multi-cloud and hybrid environments. I spec
 <h2> Cloud and CyberSecurity Projects:</h2>
 
  <b>Zero-Trust Serverless Clinical Data Pipeline (Azure) Lab</b>
-  - <b>[(https://github.com/brireyn/azure-zero-trust-serverless-pipeline)] </b>
+  - <b>[Zero-Trust Serverless Clinical Data Pipeline Lab](https://github.com/brireyn/azure-zero-trust-serverless-pipeline) </b>
 
 - <b>SIEM Analysis Lab</b>
   - <b>[Azure HoneyPot SIEM Analysis](https://github.com/brireyn/SIEM-Analysis-Lab) </b>
